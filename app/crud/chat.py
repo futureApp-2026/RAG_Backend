@@ -1,5 +1,5 @@
 from sqlalchemy.orm import Session
-from app.models.chat import Chat
+from app.models.chat import ChatSession as Chat
 from app.schemas.chat import ChatSessionCreate as ChatCreate
 
 # Create a new chat
